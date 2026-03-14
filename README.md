@@ -1,4 +1,4 @@
-# Time-series-interest-rate-forecast
+# ARIMA-GARCH-interest-rate-forecast
 # Vietnam 10Y Government Bond Yield Forecast (ARIMA-GARCH)
 
 ## Overview
